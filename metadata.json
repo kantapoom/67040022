@@ -1,0 +1,6 @@
+{
+  "name": "ซอมบี้ปิกเซล: 4 สาวลุยดงผีดิบ",
+  "description": "เกมยิงซอมบี้มุมมองบนสไตล์พิกเซลอาร์ต พร้อม 4 ตัวละครสาวสุดน่ารัก อาวุธเฉพาะตัว ระบบอัปเกรด และโหมดทีม",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
